@@ -1,0 +1,36 @@
+========== AI RESUME ANALYSIS ==========
+Match Percentage: 87.5%
+
+Matched Skills:
+- machine learning
+- api
+- git
+- cloud
+- python
+- data analysis
+- sql
+
+Missing Skills:
+- teamwork
+
+Skill Frequency in Resume:
+- python: 2 time(s)
+- java: 2 time(s)
+- javascript: 1 time(s)
+- sql: 1 time(s)
+- html: 1 time(s)
+- css: 1 time(s)
+- git: 2 time(s)
+- api: 1 time(s)
+- machine learning: 1 time(s)
+- data analysis: 2 time(s)
+- nlp: 0 time(s)
+- cloud: 1 time(s)
+- problem solving: 0 time(s)
+- teamwork: 0 time(s)
+
+Strongest Skill: python
+
+AI Feedback: Strong resume match.
+
+=======================================

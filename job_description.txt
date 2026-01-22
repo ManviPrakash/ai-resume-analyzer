@@ -1,0 +1,10 @@
+We are looking for a junior software developer.
+Strong Python programming skills are required.
+Experience with SQL and database management is preferred.
+Knowledge of API development is important.
+Familiarity with Git version control is required.
+Understanding of data analysis concepts is a plus.
+Basic machine learning knowledge is an advantage.
+The candidate should have good teamwork skills.
+Cloud computing knowledge is preferred.
+Strong communication skills are required.

@@ -1,0 +1,20 @@
+I am a computer programming student with strong problem-solving skills.
+I have experience working with Python for application development.
+I used Python for data analysis and automation tasks.
+I have worked with SQL to design and manage databases.
+I have experience creating and consuming REST APIs.
+I am familiar with Git and GitHub for version control.
+I have completed multiple academic projects using Java.
+I understand basic machine learning concepts and workflows.
+I performed data cleaning and data analysis on project datasets.
+I created reports and visualizations from analyzed data.
+I worked in team-based projects following agile methodology.
+I collaborated with classmates to design and implement solutions.
+I tested applications and fixed bugs during development.
+I followed coding best practices and wrote clean code.
+I have basic knowledge of cloud computing concepts.
+I am comfortable working with HTML and CSS.
+I have beginner-level knowledge of JavaScript.
+I documented project requirements and results clearly.
+I managed deadlines and delivered projects on time.
+I am eager to learn new technologies and tools.
